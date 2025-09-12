@@ -9,7 +9,7 @@ Welcome to Simply Buy!
 Ecommerce Backend : Service is Live!
 
 Check GitHub for Postman Documentation:
-Link : https://github.com/simply-hemant/ecommerce-backend
+Link : https://github.com/simplyhemant/simply_buy?tab=readme-ov-file
 
 ---
 
